@@ -1,0 +1,15 @@
+# Minimal training config for DETR
+train_images: /path/to/coco/train2017
+train_ann: /path/to/coco/annotations/instances_train2017.json
+val_images: /path/to/coco/val2017
+val_ann: /path/to/coco/annotations/instances_val2017.json
+
+num_queries: 100
+batch_size: 2
+epochs: 150
+lr: 1.0e-4
+weight_decay: 1.0e-4
+lr_backbone: 1.0e-5
+amp: true
+output_dir: checkpoints
+save_interval: 1
